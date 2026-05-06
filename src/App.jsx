@@ -4,49 +4,58 @@ function App() {
 
       {/* NAVBAR */}
       <nav className="navbar">
-        <h2 className="logo">ACADEMICIA</h2>
+
+        <h2 className="logo">
+          ACADEMICIA
+        </h2>
 
         <div className="nav-links">
           <a href="#about">About</a>
           <a href="#solutions">Solutions</a>
-          <a href="#process">Process</a>
-          <a href="#contact">Contact</a>
+          <button className="nav-btn">
+            Request Demo
+          </button>
         </div>
+
       </nav>
+        
 
       {/* HERO */}
       <section className="hero">
+
         <div className="hero-overlay">
 
+          <p className="hero-tag">
+            Smart Campus Digital Solutions
+          </p>
+
           <h1>
-            Digitizing Colleges.
+            Transforming Traditional
             <br />
-            Simplifying Accreditation.
-            <br />
-            Securing Academic Records.
+            Institutions into
+            <span> Digital Campuses</span>
           </h1>
 
-          <p>
-            One unified platform for document verification,
-            attendance automation, CO-PO tracking,
-            faculty analytics, and institutional digital transformation.
+          <p className="hero-subtext">
+            Verification, automation, analytics,
+            and institutional transformation —
+            all in one ecosystem.
           </p>
 
           <div className="hero-buttons">
+
             <button className="btn-primary">
-              Request Demo
+              Explore Platform
             </button>
 
             <button className="btn-secondary">
-              Explore Solutions
+              Book Demo
             </button>
-          </div>
 
-          <div className="trust-badge">
-            Pilot implementation available for academic institutions
           </div>
 
         </div>
+
       </section>
 
       {/* ABOUT */}
