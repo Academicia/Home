@@ -2,73 +2,224 @@ function App() {
   return (
     <div>
 
+      {/* NAVBAR */}
+      <nav className="navbar">
+        <h2 className="logo">ACADEMICIA</h2>
+
+        <div className="nav-links">
+          <a href="#about">About</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
       {/* HERO */}
       <section className="hero">
-        <h1 style={{ fontSize: "50px" }}>Academicia</h1>
-        <p style={{ fontSize: "20px" }}>
-          Transforming Traditional Campuses into Smart Digital Institutions
-        </p>
-        <button className="btn">Book a Demo</button>
+        <div className="hero-overlay">
+
+          <h1>
+            Digitizing Colleges.
+            <br />
+            Simplifying Accreditation.
+            <br />
+            Securing Academic Records.
+          </h1>
+
+          <p>
+            One unified platform for document verification,
+            attendance automation, CO-PO tracking,
+            faculty analytics, and institutional digital transformation.
+          </p>
+
+          <div className="hero-buttons">
+            <button className="btn-primary">
+              Request Demo
+            </button>
+
+            <button className="btn-secondary">
+              Explore Solutions
+            </button>
+          </div>
+
+          <div className="trust-badge">
+            Pilot implementation available for academic institutions
+          </div>
+
+        </div>
       </section>
 
       {/* ABOUT */}
-      <section className="section">
+      <section className="section" id="about">
+
         <h2>About Academicia</h2>
-        <p>
-          Academicia provides digital solutions for colleges including document authentication,
-          attendance systems, CO-PO attainment, and more.
+
+        <p className="section-text">
+          Academicia helps educational institutions transform traditional
+          workflows into intelligent digital ecosystems.
+          Our solutions reduce manual work, improve transparency,
+          support accreditation processes, and modernize campus operations.
         </p>
+
       </section>
 
-      {/* SERVICES */}
-      <section className="section" style={{ background: "#eef2ff" }}>
+      {/* SOLUTIONS */}
+      <section className="section solutions-bg" id="solutions">
+
         <h2>Our Solutions</h2>
 
         <div className="grid">
-          {[
-            "Document Authentication",
-            "Digital Attendance",
-            "CO-PO Attainment",
-            "Faculty Analyzer",
-            "Exam System",
-            "ERP Solutions"
-          ].map((item, index) => (
-            <div key={index} className="card">
-              <h3>{item}</h3>
-              <p style={{ fontSize: "14px", color: "gray" }}>
-                Smart automation for institutions
-              </p>
-            </div>
-          ))}
+
+          <div className="card">
+            <div className="icon">📄</div>
+
+            <h3>Document Authentication</h3>
+
+            <p>
+              Secure QR-based academic document verification system.
+            </p>
+
+            <button className="card-btn">
+              Try Demo
+            </button>
+          </div>
+
+          <div className="card">
+            <div className="icon">📅</div>
+
+            <h3>Digital Attendance</h3>
+
+            <p>
+              Smart attendance management with analytics and reporting.
+            </p>
+          </div>
+
+          <div className="card">
+            <div className="icon">📊</div>
+
+            <h3>CO-PO Attainment</h3>
+
+            <p>
+              Accreditation-ready attainment analysis platform.
+            </p>
+          </div>
+
+          <div className="card">
+            <div className="icon">👨‍🏫</div>
+
+            <h3>Faculty Analyzer</h3>
+
+            <p>
+              Performance tracking and academic evaluation system.
+            </p>
+          </div>
+
+          <div className="card">
+            <div className="icon">📝</div>
+
+            <h3>Exam & Quiz Platform</h3>
+
+            <p>
+              Conduct and manage smart digital assessments.
+            </p>
+          </div>
+
+          <div className="card">
+            <div className="icon">🏫</div>
+
+            <h3>Custom ERP Solutions</h3>
+
+            <p>
+              Tailored digital infrastructure for institutions.
+            </p>
+          </div>
+
         </div>
+
       </section>
 
       {/* PROCESS */}
-      <section className="section">
+      <section className="section" id="process">
+
         <h2>How It Works</h2>
+
         <div className="steps">
-          {["Consult", "Setup", "Deploy", "Train", "Support"].map((step, i) => (
-            <div key={i} className="step">{step}</div>
-          ))}
+
+          <div className="step">1. Consultation</div>
+          <div className="step">2. Setup</div>
+          <div className="step">3. Deployment</div>
+          <div className="step">4. Training</div>
+          <div className="step">5. Support</div>
+
         </div>
+
+      </section>
+
+      {/* WHY US */}
+      <section className="section dark-section">
+
+        <h2>Why Institutions Choose Academicia</h2>
+
+        <div className="features-grid">
+
+          <div className="feature-box">
+            ✔ Built for Indian Institutions
+          </div>
+
+          <div className="feature-box">
+            ✔ Accreditation Focused
+          </div>
+
+          <div className="feature-box">
+            ✔ Secure & Scalable
+          </div>
+
+          <div className="feature-box">
+            ✔ Reduces Manual Work
+          </div>
+
+        </div>
+
       </section>
 
       {/* CONTACT */}
-      <section className="section">
-        <h2>Request Demo</h2>
-        <input placeholder="Name" />
-        <input placeholder="College" />
-        <br />
-        <button className="btn">Submit</button>
+      <section className="section" id="contact">
+
+        <h2>Request a Demo</h2>
+
+        <p className="section-text">
+          Schedule a free institutional demo and explore how Academicia can
+          digitally transform your campus operations.
+        </p>
+
+        <div className="contact-form">
+
+          <input placeholder="Your Name" />
+          <input placeholder="Institution Name" />
+          <input placeholder="Email Address" />
+          <input placeholder="Phone Number" />
+
+          <button className="btn-primary full-btn">
+            Schedule Demo
+          </button>
+
+        </div>
+
       </section>
 
       {/* FOOTER */}
       <footer>
-        © 2026 Academicia | Smart Campus Solutions
+
+        <h3>ACADEMICIA</h3>
+
+        <p>Smart Campus Digital Solutions</p>
+
+        <p>© 2026 Academicia. All rights reserved.</p>
+
       </footer>
 
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
