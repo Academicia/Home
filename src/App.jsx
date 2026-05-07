@@ -88,8 +88,16 @@ function App() {
               Secure QR-based academic document verification system.
             </p>
 
-            <button className="card-btn">
-              Try Demo
+            <button
+              className="card-btn"
+              onClick={() =>
+                window.open(
+                  "https://academicia-document-auth.onrender.com",
+                  "_blank"
+                )
+              }
+            >
+              Launch Live Demo
             </button>
           </div>
 
